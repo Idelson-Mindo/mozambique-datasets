@@ -1,10 +1,12 @@
-# Mozambique Open Data Hub | Hub de Dados Abertos de Moçambique
+# Mozambique Public datasets| Dados publicos de Moçambique
 
 ## Sobre | About
 
-O Hub de Dados Abertos de Moçambique é um repositório colaborativo que disponibiliza conjuntos de dados abertos relacionados com Moçambique. O objetivo é tornar os dados mais acessíveis para investigadores, estudantes, instituições governamentais, organizações não-governamentais, empresas e o público em geral.
+Mozambique-datasets é um repositório colaborativo que disponibiliza conjuntos de dados abertos relacionados com Moçambique. O objetivo é tornar os dados mais acessíveis para investigadores, estudantes, instituições governamentais, organizações não-governamentais, empresas e o público em geral. Este projecto foi elaborado por Idelson Mindo, MSc https://www.linkedin.com/in/idelson-mindo/
 
-Mozambique Open Data Hub is a collaborative repository that provides access to open datasets related to Mozambique. The goal is to make data more accessible to researchers, students, government institutions, non-governmental organizations, businesses, and the general public.
+Join the discord community: https://discord.gg/aNCnwAzYw
+
+Mozambique-datasets is a collaborative repository that provides access to open datasets related to Mozambique. The goal is to make data more accessible to researchers, students, government institutions, non-governmental organizations, businesses, and the general public.
 
 
 ### Limites Administrativos | Administrative Boundaries
